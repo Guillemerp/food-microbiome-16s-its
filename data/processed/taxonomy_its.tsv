@@ -1,0 +1,13 @@
+asv_id	marker	ncbi_taxid	kingdom	phylum	family	genus	species
+ASVITS_01	ITS	559292	Fungi	Ascomycota	Saccharomycetaceae	Saccharomyces	Saccharomyces cerevisiae
+ASVITS_02	ITS	29833	Fungi	Ascomycota	Saccharomycodaceae	Hanseniaspora	Hanseniaspora uvarum
+ASVITS_03	ITS	27326	Fungi	Ascomycota	Metschnikowiaceae	Metschnikowia	Metschnikowia pulcherrima
+ASVITS_04	ITS	381046	Fungi	Ascomycota	Saccharomycetaceae	Lachancea	Lachancea thermotolerans
+ASVITS_05	ITS	4950	Fungi	Ascomycota	Saccharomycetaceae	Torulaspora	Torulaspora delbrueckii
+ASVITS_06	ITS	1247836	Fungi	Ascomycota	Trichomonascaceae	Starmerella	Starmerella bacillaris
+ASVITS_07	ITS	36015	Fungi	Ascomycota	Pichiaceae	Pichia	Pichia kluyveri
+ASVITS_08	ITS	5007	Fungi	Ascomycota	Pichiaceae	Brettanomyces	Brettanomyces bruxellensis
+ASVITS_09	ITS	40559	Fungi	Ascomycota	Sclerotiniaceae	Botrytis	Botrytis cinerea
+ASVITS_10	ITS	5599	Fungi	Ascomycota	Pleosporaceae	Alternaria	Alternaria alternata
+ASVITS_11	ITS	40993	Fungi	Ascomycota	Aspergillaceae	Aspergillus	Aspergillus carbonarius
+ASVITS_12	ITS	5507	Fungi	Ascomycota	Nectriaceae	Fusarium	Fusarium oxysporum

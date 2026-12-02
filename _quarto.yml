@@ -1,0 +1,27 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Wine Fermentation Microbiome (16S + ITS)"
+  navbar:
+    left:
+      - href: index.qmd
+        text: "Interactive Report"
+    right:
+      - icon: github
+        href: https://github.com/Guillemerp/food-microbiome-16s-its
+        text: "GitHub"
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 3
+    toc-location: left
+    code-fold: true
+    code-summary: "Show R code"
+    smooth-scroll: true
+    self-contained-math: true
+    fig-width: 9
+    fig-height: 5.5

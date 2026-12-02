@@ -1,0 +1,12 @@
+_site/
+.quarto/
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+data/demo_fastq/*/filtered/

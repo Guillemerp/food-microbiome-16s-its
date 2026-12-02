@@ -1,0 +1,13 @@
+asv_id	marker	ncbi_taxid	kingdom	phylum	family	genus	species
+ASV16S_01	16S	1247	Bacteria	Bacillota	Lactobacillaceae	Oenococcus	Oenococcus oeni
+ASV16S_02	16S	1590	Bacteria	Bacillota	Lactobacillaceae	Lactiplantibacillus	Lactiplantibacillus plantarum
+ASV16S_03	16S	1580	Bacteria	Bacillota	Lactobacillaceae	Levilactobacillus	Levilactobacillus brevis
+ASV16S_04	16S	51663	Bacteria	Bacillota	Lactobacillaceae	Pediococcus	Pediococcus damnosus
+ASV16S_05	16S	435	Bacteria	Pseudomonadota	Acetobacteraceae	Acetobacter	Acetobacter aceti
+ASV16S_06	16S	442	Bacteria	Pseudomonadota	Acetobacteraceae	Gluconobacter	Gluconobacter oxydans
+ASV16S_07	16S	294	Bacteria	Pseudomonadota	Pseudomonadaceae	Pseudomonas	Pseudomonas fluorescens
+ASV16S_08	16S	303	Bacteria	Pseudomonadota	Pseudomonadaceae	Pseudomonas	Pseudomonas putida
+ASV16S_09	16S	135461	Bacteria	Bacillota	Bacillaceae	Bacillus	Bacillus subtilis
+ASV16S_10	16S	1404	Bacteria	Bacillota	Bacillaceae	Priestia	Priestia megaterium
+ASV16S_11	16S	358	Bacteria	Pseudomonadota	Rhizobiaceae	Agrobacterium	Agrobacterium tumefaciens
+ASV16S_12	16S	754774	Bacteria	Pseudomonadota	Rhizobiaceae	Rhizobium	Rhizobium leguminosarum
