@@ -29,14 +29,14 @@ meta <- read_tsv("data/processed/sample_metadata.tsv", show_col_types = FALSE) |
     treatment = factor(treatment, levels = c("Control_Spontaneous", "Bioprotection_SO2Free"))
   )
 
-track_qc <- read_tsv("data/processed/dada2_read_tracking.tsv", show_col_types = FALSE)
+track_qc <- read_tsv("data/processed/dada2_read_tracking.tsv", col_types = cols(marker = col_character()))
 counts_16s <- read_tsv("data/processed/asv_counts_16s.tsv", show_col_types = FALSE)
 counts_its <- read_tsv("data/processed/asv_counts_its.tsv", show_col_types = FALSE)
-tax_16s <- read_tsv("data/processed/taxonomy_16s.tsv", show_col_types = FALSE)
-tax_its <- read_tsv("data/processed/taxonomy_its.tsv", show_col_types = FALSE)
+tax_16s <- read_tsv("data/processed/taxonomy_16s.tsv", col_types = cols(marker = col_character()))
+tax_its <- read_tsv("data/processed/taxonomy_its.tsv", col_types = cols(marker = col_character()))
 
 # Direct ecosystem bridge: curated v2.0 functional table exported by `taxfunc-db-curator`
-func_db <- read_tsv("data/reference_from_curator/taxon_functional_annotations_v2.0.tsv", show_col_types = FALSE)
+func_db <- read_tsv("data/reference_from_curator/taxon_functional_annotations_v2.0.tsv", col_types = cols(marker = col_character()))
 
 # Helper: relative abundance long table
 to_rel_long <- function(cnt_df, tax_df, marker_label) {
